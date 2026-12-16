@@ -276,6 +276,8 @@ describe.skipIf(!CHROME)('booth in a real browser', () => {
     });
     const written = await page.evaluate(() => (window as unknown as { __written: number }).__written);
     expect(written - before).toBeGreaterThan(20_000); // a whole sticker after the partial one
+    // "Geprint!" covers the review for 1.8 s; puppeteer 26 refuses to click a covered node.
+    await page.waitForSelector('#print-overlay[hidden]');
     await page.click('#done');
     await page.waitForSelector('#booth:not([hidden])');
   });

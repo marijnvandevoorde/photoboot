@@ -22,7 +22,7 @@
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.11",
-    "@capacitor/cli": "^8.7.1",
+    "@capacitor/cli": "^9.0.0",
     "@types/node": "^26.6.12",
     "@types/web-bluetooth": "^0.0.22",
     "@vitejs/plugin-basic-ssl": "^2.3.0",
@@ -33,11 +33,11 @@
     "vitest": "^5.1.2"
   },
   "dependencies": {
-    "@capacitor-community/bluetooth-le": "^8.4.0",
-    "@capacitor-community/keep-awake": "^8.0.1",
-    "@capacitor/core": "^8.7.1",
-    "@capacitor/ios": "^8.7.1",
-    "@capgo/native-purchases": "^8.11.2",
+    "@capacitor-community/bluetooth-le": "^9.0.0",
+    "@capacitor-community/keep-awake": "^9.0.0",
+    "@capacitor/core": "^9.0.0",
+    "@capacitor/ios": "^9.0.0",
+    "@capgo/native-purchases": "^9.0.1",
     "mysql2": "^3.26.6",
     "qrcode-generator": "^2.0.4"
   },
@@ -47,7 +47,6 @@
   "overrides": {
     "xcode": {
       "uuid": "^11.1.1"
-    },
-    "tar": "8.1.2"
+    }
   }
 }

@@ -17,6 +17,7 @@
       "!**/ios/App/App/public",
       "!**/ios/**/build",
       "!**/ios/**/DerivedData",
+      "!**/ios/App/CapApp-SPM/symlinks",
       "!**/*.md",
       "!**/*.yml",
       "!**/*.yaml"

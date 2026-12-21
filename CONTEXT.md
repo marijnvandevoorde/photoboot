@@ -334,6 +334,8 @@ Only open items; delete a line when it's done.
   "I agree to the agreement"); it covers the Storage Box with every encrypted backup, not just photoboot's.
   Oracle, Cloudflare, Brevo and Stripe include one in their terms.
 - iPad: check that the camera (`getUserMedia`) works inside Bluefy.
+- iPad app on Capacitor 9 (photoboot#46, merged 2026-12-19): test Bluetooth printing and the purchase flow on a
+  real iPad before the next device build (only the simulator build was checked).
 - Real test prints of the Pop art / Woodcut / Stipple styles (tuned on screen only): dot gain, thin
   template strokes, tear margin length.
 

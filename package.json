@@ -37,7 +37,7 @@
     "@capacitor-community/keep-awake": "^9.0.0",
     "@capacitor/core": "^9.2.1",
     "@capacitor/ios": "^9.2.1",
-    "@capgo/native-purchases": "^9.0.1",
+    "@capgo/native-purchases": "^9.0.2",
     "mysql2": "^3.26.6",
     "qrcode-generator": "^2.0.4"
   },

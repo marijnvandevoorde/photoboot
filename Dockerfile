@@ -10,7 +10,11 @@ FROM node:26.15.1-alpine
 WORKDIR /app
 ENV NODE_ENV=production PORT=8080 SHARE_DIR=/data/shares
 COPY package.json package-lock.json ./
-RUN npm ci --omit=dev --ignore-scripts --no-audit --no-fund && npm cache clean --force
+# apk upgrade picks up Alpine fixes before the base image is rebuilt. Nothing runs npm at
+# runtime, and its bundled tar carries open CVEs, so it goes.
+RUN npm ci --omit=dev --ignore-scripts --no-audit --no-fund && npm cache clean --force \
+ && apk upgrade --no-cache \
+ && rm -rf /usr/local/lib/node_modules/npm /usr/local/bin/npm /usr/local/bin/npx /root/.npm
 COPY server ./server
 COPY --from=build /app/dist ./dist
 RUN mkdir -p /data/shares /data/events && chown node:node /data/shares /data/events
